@@ -1,88 +1,55 @@
-#Player Management and Scheduling System
-------------------------------------------
+# 🏆 Player Management & Scheduling System
 
-This repository contains the final implementation of an academic programming project.
+🌍 **[English](README.md) · [Español](README.es.md)**
 
-The project implements various abstract data types (ADTs) and dynamic structures in C++, such as:
+> Academic C++ project implementing custom dynamic data structures and ADTs to manage players, matches, and events.
 
-- Dates and events
+## 📋 Overview
+Final implementation for a Data Structures course: a system built from scratch using custom abstract data types (ADTs) and dynamic structures — no standard library containers — to manage dates, events, matches, and players.
+
+## 🚀 Features
+- Dates and events management
 - Event agendas
 - Moves, matches, and players
-- Lists (singly and doubly linked)
-- Stacks and queues
-- Binary search trees
-- Sets of identifiers
-- Applications that integrate all these ADTs
+- Custom-built: singly/doubly linked lists, stacks, queues, binary search trees, sets, priority queue
+- Automated test suite provided by the course, run via Makefile
 
--------------------------------------------------------------------------------------------------------------------------------------
+## 🧱 Tech Stack
+- C++
+- Makefile
+- Linux (target environment)
 
-##📂 Repository Structure
+## 📁 Project Structure
 ```
-agenda_de_eventos/
-│── include/         # Header files (.h)
-│── src/             # C++ implementations (.cpp)
-│── test/            # Test cases (.in and .out)
-│   └── salidas/     # Folder where test outputs are generated
-│── obj/             # Object files generated during compilation
-│── Makefile         # Build rules (provided)
-│── principal.cpp    # Main program (provided)
-│── README.md
-│── README.es.md
-
+include/       → header files (.h)
+src/           → C++ implementations (.cpp) — authored by me
+test/          → test cases (.in / .out), provided by the course
+obj/           → object files generated on build
+Makefile       → build rules, provided by the course
+principal.cpp  → main program, provided by the course
 ```
 
-> 🔹 Note: `principal.cpp`, the `Makefile`, and the test files were provided by the instructors.  
-> 🔹 The `.cpp` files in `src/` are the implementations I developed (see Authoring section).  
-> 🔹 The `obj/` and `test/salidas/` folders are included even if empty, using `.gitkeep` files, because they are necessary for the Makefile to work correctly.
+## ▶️ Getting Started
+> Built for Linux; compiling on macOS/Windows may need compiler flag adjustments.
 
--------------------------------------------------------------------------------------------------------------------------------------
-
-##⚙️ Compilation and Execution
-
-> ⚠️ Note: This project is intended for a Linux environment. Compilation on macOS or Windows may require adjustments to the compiler or compilation flags.
-
-Compile the project:
-
-```
+```bash
 make
-```
-
-Run the program:
-```
 ./principal
 ```
 
-Run an example test:
-```
-./principal < test/fecha1-crear-imprimir-liberar.in
+Run a specific test case:
+```bash
+./principal < test/CP1-crear-liberar-vacia-esta-insertar.in
 ```
 
-Run all tests automatically:
-```
+Run the full automated test suite:
+```bash
 make testing
 ```
--------------------------------------------------------------------------------------------------------------------------------------
 
-##✍️ Authorship
+## ✍️ Authorship
+`principal.cpp`, the `Makefile`, and the test files (`.in`/`.out`) were provided by the course. All `.cpp` files under `src/` are my own implementation: `fecha.cpp`, `jugada.cpp`, `jugador.cpp`, `partida.cpp`, `jugadoresLDE.cpp`, `jugadoresABB.cpp`, `pilaJugador.cpp`, `colaJugadoresABB.cpp`, `conjuntoIds.cpp`, `tablaJugadores.cpp`, `aplicaciones.cpp`, `colaDePrioridadJugador.cpp`.
 
-Files implemented by me:
-
-- `src/fecha.cpp`
-- `src/jugada.cpp`
-- `src/jugador.cpp`
-- `src/partida.cpp`
-- `src/jugadoresLDE.cpp`
-- `src/jugadoresABB.cpp`
-- `src/pilaJugador.cpp`
-- `src/colaJugadoresABB.cpp`
-- `src/conjuntoIds.cpp`
-- `src/tablaJugadores.cpp`
-- `src/aplicaciones.cpp`
-- `src/colaDePrioridadJugador.cpp`
->📌 `principal.cpp`, the `Makefile` and the tests (.in / .out) were provided by the course.
-
--------------------------------------------------------------------------------------------------------------------------------------
-
-##👤 Author
-
-Rodrigo Navone
+## 👤 Author
+**Rodrigo Navone**
+[GitHub](https://github.com/Rodri1923) · [LinkedIn](https://www.linkedin.com/in/rodrigonavone)
