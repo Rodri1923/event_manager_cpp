@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar valgrind
+        run: sudo apt-get update && sudo apt-get install -y valgrind
+      - name: Compilar
+        run: |
+          mkdir -p obj
+          make
+      - name: Correr casos de prueba
+        run: |
+          fail=0
+          for f in test/*.in; do
+            b="${f%.in}"
+            if timeout 10 ./principal < "$f" 2>&1 | diff -q - "$b.out" > /dev/null; then
+              echo "OK   $b"
+            else
+              echo "FAIL $b"; fail=1
+            fi
+          done
+          exit $fail
+      - name: Chequeo de memoria (valgrind, casos públicos)
+        run: |
+          for id in tarea3-combinado jugadoresLDE1-nuevasFunciones tabla1-crearLiberar tabla2-insertarImprimir tabla3-eliminarPerteneceObtener tabla4-combinado CP1-crear-liberar-vacia-esta-insertar CP2-prioritario-prioridad-insertar CP3-eliminar CP4-invertirPrioridad aplicaciones1-listarEnOrden; do
+            make "t-$id"
+          done 2>&1 | tee valgrind.log
+          ! grep -q "^[<>]" valgrind.log

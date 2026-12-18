@@ -1,5 +1,7 @@
 # 🏆 Sistema de Gestión de Jugadores y Partidas
 
+[![CI](https://github.com/Rodri1923/event_manager_cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/Rodri1923/event_manager_cpp/actions/workflows/ci.yml)
+
 🌍 **[English](README.md) · [Español](README.es.md)**
 
 > Proyecto académico en C++ que implementa estructuras dinámicas y TADs propios para gestionar jugadores, partidas y eventos.
