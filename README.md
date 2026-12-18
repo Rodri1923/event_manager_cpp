@@ -1,5 +1,7 @@
 # 🏆 Player Management & Scheduling System
 
+[![CI](https://github.com/Rodri1923/event_manager_cpp/actions/workflows/ci.yml/badge.svg)](https://github.com/Rodri1923/event_manager_cpp/actions/workflows/ci.yml)
+
 🌍 **[English](README.md) · [Español](README.es.md)**
 
 > Academic C++ project implementing custom dynamic data structures and ADTs to manage players, matches, and events.
